@@ -3,9 +3,15 @@
 ## Date (01-30-2024)
 Attendees: Rasheed Al-Shwaf, Kassem Ataya, Parham Marzban, Audi Woodside, Kevin Zheng
 ### Objective: ()
-* Point 1
-* Point 2
-* Point 3
+## Agenda
+*Share email for presentation doc and meeting minutes 
+*Add to Github repository 
+*Explanation of Nostalgify 
+*Discuss team roles 
+*Discuss slides 
+*Delegate work for slides
+
+## Tasks
 
 ## Date (dd-MM-YYYY)
 Attendees: Group member names,
