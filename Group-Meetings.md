@@ -21,7 +21,6 @@ Attendees: Rasheed Al-Shwaf, Kassem Ataya, Parham Marzban, Audi Woodside, Kevin 
 
 ## Date (02-03-2024)
 Attendees: Kassem Ataya, Audi Woodside, Kevin Zheng
-### Objective: Requirement Brainstorming
 ### Agenda
 * Brainstorm functional and non-functional requirements
 * Go through requirements and elaborate more descriptively
@@ -39,7 +38,6 @@ Attendees: Kassem Ataya, Audi Woodside, Kevin Zheng
 
 ## Date (02-04-2024)
 Attendees: Muhammad Ali, Rasheed Al-Shwaf, Parham Marzban, Audi Woodside, Kevin Zheng
-### Objective: Requirement Clarification
 ### Agenda
 * Sprint planning: Sprint 1
 * Went through requirements and elaborate more descriptively
