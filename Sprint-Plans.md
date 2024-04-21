@@ -37,3 +37,4 @@
     * Home Screen
     * Library
     * Profile
+* UI redesign
