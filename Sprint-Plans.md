@@ -1,4 +1,5 @@
 # Sprint 1
+* Setting up expo foundation
 * UI planning 
     * Log-in
     * Home
