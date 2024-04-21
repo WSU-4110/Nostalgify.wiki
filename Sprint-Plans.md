@@ -19,6 +19,10 @@
         * Liked songs
 * Hitting camera opens camera button
 * Can open photo gallery
+* Page functionality
+    * Login
+    * Camera
+    * Settings
 
 # Sprint 3
 * Spotify API
@@ -30,3 +34,7 @@
 * Database
     * Link photos and song
     * Link tags and song
+* Page functionality
+    * Home Screen
+    * Library
+    * Profile
