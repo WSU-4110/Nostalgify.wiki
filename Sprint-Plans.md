@@ -14,10 +14,8 @@
 * Spotify API
     * Fetching token
     * Use token to fetch user info
-        * Playlists
-        * Artists
-        * Albums
-        * Liked songs
+        * Currently Playing song
+        * Last played songs
 * Hitting camera opens camera button
 * Can open photo gallery
 * Page functionality
